@@ -1,25 +1,30 @@
-import { Analytics } from '@vercel/analytics/next'
-import type { Metadata, Viewport } from 'next'
-import { Newsreader, Geist_Mono } from 'next/font/google'
-import './globals.css'
-
-const anthropicSerif = Newsreader({
-  subsets: ['latin'],
-  variable: '--font-anthropic-serif',
-  display: 'swap',
-})
-
-const geistMono = Geist_Mono({
-  subsets: ['latin'],
-  variable: '--font-geist-mono',
-  display: 'swap',
-})
+import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Shiva Prasad Onteru — Software & AI Developer',
   description:
-    'Shiva Prasad Onteru builds intelligent systems across software, AI and automation. NASA Space Apps Challenge India 2024 National Winner.',
-  generator: 'v0.app',
+    'Shiva Prasad Onteru is a Software and AI Developer building intelligent, scalable systems across AI, automation, and hardware.',
+
+  metadataBase: new URL('https://shivaprasadonteru.vercel.app'),
+
+  alternates: {
+    canonical: '/',
+  },
+
+  openGraph: {
+    title: 'Shiva Prasad Onteru — Software & AI Developer',
+    description:
+      'Software and AI Developer building intelligent, scalable systems across AI, automation, and hardware.',
+    url: 'https://shivaprasadonteru.vercel.app',
+    siteName: 'Shiva Prasad Onteru',
+    type: 'website',
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
   icons: {
     icon: [
       {
@@ -37,30 +42,4 @@ export const metadata: Metadata = {
     ],
     apple: '/apple-icon.png',
   },
-}
-
-export const viewport: Viewport = {
-  colorScheme: 'light',
-  themeColor: '#ffffff',
-  width: 'device-width',
-  initialScale: 1,
-  maximumScale: 5,
-}
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
-  return (
-    <html
-      lang="en"
-      className={`light bg-background ${anthropicSerif.variable} ${geistMono.variable}`}
-    >
-      <body className="font-sans antialiased">
-        {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
-      </body>
-    </html>
-  )
 }
