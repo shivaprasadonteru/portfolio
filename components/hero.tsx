@@ -52,7 +52,7 @@ export function Hero({ profileSrc }: { profileSrc?: string }) {
                 {profileSrc ? (
                   <Image
                     src={profileSrc}
-                    alt="Portrait of Shiva Prasad Onteru"
+                    alt="Portrait of Shiva Prasad"
                     fill
                     priority
                     className="object-cover"
@@ -89,7 +89,7 @@ export function Hero({ profileSrc }: { profileSrc?: string }) {
             data-visible="true"
             style={{ '--reveal-delay': '150ms' } as React.CSSProperties}
           >
-            Portfolio · 2024
+            Portfolio · 2026
           </p>
 
           <h1

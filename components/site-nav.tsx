@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { cn } from '@/lib/utils'
 
 const LINKS = [
-  { label: 'Work Projects', href: '#work' },
+  { label: 'Projects', href: '#work' },
   { label: 'Experience', href: '#experience' },
   { label: 'Skills', href: '#stack' },
   { label: 'Achievements & Awards', href: '#recognition' },

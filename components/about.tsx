@@ -11,17 +11,14 @@ export function About() {
         </Reveal>
         <Reveal delay={120}>
           <p className="mt-8 text-pretty text-2xl font-medium leading-snug tracking-tight sm:text-3xl">
-            I&apos;m Shiva Prasad Onteru — a developer who is happiest at the
-            point where software, AI and hardware meet.
+            I&apos;m  Shiva Prasad Onteru — an engineer passionate about innovation, building intelligent and scalable systems across software, AI, and hardware to solve real-world problems and turn ambitious ideas into practical technology.
+
           </p>
         </Reveal>
         <Reveal delay={220}>
           <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
-            My work spans AI-powered education platforms used by thousands of
-            students, personalized learning systems, and autonomous drone
-            control. I care about building things that leave the demo stage —
-            systems that stay stable, scale to real users, and earn recognition
-            because they genuinely work.
+         I’m a Computer Science (Data Science) student and AI-focused developer who builds scalable, real-world software across AI, automation, and intelligent systems. My work includes AI-powered education platforms, personalized learning systems, and autonomous drone technology. I enjoy turning ideas into reliable, production-ready solutions that can serve real users, scale effectively, and create meaningful impact.
+
           </p>
         </Reveal>
         <Reveal delay={320}>

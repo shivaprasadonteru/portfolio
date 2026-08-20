@@ -79,10 +79,10 @@ export function Contact() {
 
         <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 sm:flex-row sm:items-center">
           <span className="text-sm text-brand-deep-foreground/70">
-            Shiva Prasad Onteru — Software &amp; AI Developer
+          
           </span>
           <span className="font-mono text-xs text-brand-deep-foreground/50">
-            © {new Date().getFullYear()} · Built with intent
+            © {new Date().getFullYear()} Shiva Prasad Onteru. All rights reserved.
           </span>
         </div>
       </div>
